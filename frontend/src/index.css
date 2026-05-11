@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-color-destructive-foreground: var(--color-destructive-foreground);
+}
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+    --skeleton: 210 18% 88%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 33% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 25% 95%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 210 25% 95%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 32% 89%;
+    --btn-border: 214 32% 89%;
+    --input: 214 32% 89%;
+    --ring: 221 83% 53%;
+    --radius: 1.1rem;
+    --muted-2: 210 20% 92%;
+    --muted-2-foreground: 215 16% 47%;
+    --gradient-1: 221 83% 53%;
+    --gradient-2: 188 94% 43%;
+    --gradient-3: 173 80% 40%;
+    --font-sans: "Manrope", sans-serif;
+    --font-serif: "Fraunces", serif;
+    --font-mono: "IBM Plex Mono", monospace;
+    --font-cursive: "Caveat", cursive;
+    --destructive-foreground-raw: oklch(1 0 0);
+  }
+
+  .dark {
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+    --skeleton: 218 36% 16%;
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 240 5.9% 10%;
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 3.7% 15.9%;
+    --btn-border: 217 32% 18%;
+    --input: 240 3.7% 15.9%;
+    --ring: 240 4.9% 83.9%;
+    --destructive-foreground-raw: oklch(1 0 0);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color-scheme: light;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    margin: 0;
+    min-height: 100vh;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background:
+      radial-gradient(circle at top left, rgba(96, 165, 250, 0.14), transparent 28%),
+      radial-gradient(circle at top right, rgba(34, 197, 94, 0.08), transparent 24%),
+      linear-gradient(180deg, #f8fbff 0%, #f3f6fb 100%);
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+@layer components {
+  .g-button {
+    @apply rounded-[var(--radius)] border;
+    border-color: hsl(var(--btn-border));
+  }
+}

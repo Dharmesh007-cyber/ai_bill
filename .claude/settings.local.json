@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk 'NR>=110 && NR<=145' frontend/src/App.jsx)",
+      "Bash(node:*)"
+    ]
+  }
+}
